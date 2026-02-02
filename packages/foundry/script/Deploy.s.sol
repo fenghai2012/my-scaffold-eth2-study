@@ -3,6 +3,7 @@ pragma solidity ^0.8.19;
 
 import "./DeployHelpers.s.sol";
 import { DeployYourContract } from "./DeployYourContract.s.sol";
+import { DeployBank } from "./DeployBank.s.sol";
 
 /**
  * @notice Main deployment script for all contracts
@@ -22,5 +23,7 @@ contract DeployScript is ScaffoldETHDeploy {
         // Deploy another contract
         // DeployMyContract myContract = new DeployMyContract();
         // myContract.run();
+        DeployBank bank = new DeployBank();
+        bank.run();
     }
 }
